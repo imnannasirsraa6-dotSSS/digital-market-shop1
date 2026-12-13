@@ -1,0 +1,5 @@
+-- No products are inserted by this package.
+-- Your existing products table can remain empty; the shop will show "No products yet".
+-- Add products in the authenticated admin panel. To display them in the shop,
+-- enter the exact status value active. Confirm your status column permits that value.
+-- Do not run the previous version of this seed: it referenced columns not in your schema.
